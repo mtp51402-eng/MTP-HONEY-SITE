@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="MTP Herbal Honey jar"><defs>
+<linearGradient id="honey" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6c344"/><stop offset=".55" stop-color="#e49a14"/><stop offset="1" stop-color="#b86e08"/></linearGradient>
+<linearGradient id="glassL" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".30"/><stop offset=".22" stop-color="#fff" stop-opacity="0"/><stop offset=".8" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".22"/></linearGradient>
+<linearGradient id="lid" x1="0" x2="1"><stop offset="0" stop-color="#1f4a3b"/><stop offset=".5" stop-color="#2d6652"/><stop offset="1" stop-color="#17372c"/></linearGradient>
+<linearGradient id="cin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9763f"/><stop offset=".5" stop-color="#8a4f25"/><stop offset="1" stop-color="#6a3a18"/></linearGradient>
+<linearGradient id="tur" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0a21a"/><stop offset="1" stop-color="#c46f0b"/></linearGradient>
+<linearGradient id="gin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dcb67a"/><stop offset="1" stop-color="#b08545"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f6c344" stop-opacity=".55"/><stop offset="1" stop-color="#f6c344" stop-opacity="0"/></radialGradient>
+</defs><g transform="translate(0,0) scale(1.0)">
+  <ellipse cx="200" cy="470" rx="150" ry="18" fill="#000" opacity=".28"/>
+  <rect x="118" y="22" width="164" height="52" rx="12" fill="url(#lid)"/>
+  <rect x="108" y="68" width="184" height="26" rx="9" fill="#c98a12"/>
+  <rect x="108" y="68" width="184" height="9" rx="4" fill="#f3c654" opacity=".75"/>
+  <path d="M104 96h192q30 20 30 70v232q0 62-60 62H134q-60 0-60-62V166q0-50 30-70z" fill="url(#honey)"/>
+  <path d="M104 96h192q30 20 30 70v232q0 62-60 62H134q-60 0-60-62V166q0-50 30-70z" fill="url(#glassL)"/>
+  <path d="M100 100c-14 12-22 36-22 66v232c0 40 22 62 56 62" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="7" stroke-linecap="round"/>
+  <path d="M300 118c10 14 14 30 14 50v200" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="5" stroke-linecap="round"/>
+  <path d="M150 94v46c0 14 20 14 20 0V94z M232 94v70c0 16 22 16 22 0V94z" fill="#f2b429"/>
+  <rect x="96" y="186" width="208" height="170" rx="14" fill="#f7efd7"/><rect x="104" y="194" width="192" height="154" rx="9" fill="none" stroke="#c98a12" stroke-width="1.6"/><text x="200" y="250" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="46" fill="#16342a">MTP</text><path d="M150 266h100" stroke="#c98a12" stroke-width="2"/><text x="200" y="298" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="600" font-size="25" fill="#16342a">Herbal Honey</text><text x="200" y="326" text-anchor="middle" font-family="Noto Sans Malayalam,sans-serif" font-size="12" fill="#6b5a2a" letter-spacing="1">9 HERBS • PURE HONEY</text>
+</g></svg>
