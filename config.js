@@ -28,8 +28,8 @@ window.SITE = {
       image: "images/honey.jpg",          // യഥാർത്ഥ ഫോട്ടോ ഈ പേരിൽ images ഫോൾഡറിൽ ഇട്ടാൽ അത് കാണിക്കും
       fallbackImage: "images/honey.svg",  // ഫോട്ടോ ഇല്ലെങ്കിൽ ഈ ചിത്രം
       desc: {
-        ml: "ശുദ്ധമായ തേനിൽ ഒൻപത് പരമ്പരാഗത ഔഷധക്കൂട്ടുകൾ ചേർത്ത് തയ്യാറാക്കിയത്.",
-        en: "Pure honey blended with nine traditional herbs and spices."
+        ml: "ശുദ്ധമായ തേനിന്റെ സ്വാഭാവിക മധുരവും സുഗന്ധവ്യഞ്ജനങ്ങളുടെ തനതായ രുചിയും മണവും ചേർന്ന പരമ്പരാഗത രുചിക്കൂട്ട്.",
+        en: "A traditional blend of the natural sweetness of pure honey and the taste and aroma of spices."
       },
       ingredients: {
         ml: ["ശുദ്ധമായ തേൻ", "ത്രിഫല ചൂർണം", "കരിഞ്ജീരകം", "ചുക്ക്", "അയമോദകം", "ജീരകം", "മഞ്ഞൾ", "കുരുമുളക്", "പെരുംജീരകം", "കറുവപ്പട്ട"],

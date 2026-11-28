@@ -16,6 +16,7 @@ h3{font-size:1.2rem}
 .hero{position:relative;background:radial-gradient(900px 520px at 78% 40%,#2c6a55 0,rgba(44,106,85,0) 70%),linear-gradient(180deg,var(--green) 0,var(--green2) 100%);color:#fff;padding:96px 0 64px;overflow:hidden}
 .hero-in{display:grid;grid-template-columns:1.05fr .95fr;gap:24px;align-items:center}
 .hero h1{font-size:clamp(1.9rem,6.4vw,3.1rem);font-weight:800;letter-spacing:-.2px}
+.hero .tagline{font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:600;font-size:1.2rem;color:var(--honey);margin:10px 0 0}
 .hero p{color:#cfe2d9;margin:16px 0 26px;font-size:1.08rem;max-width:34em}
 .hero-cta{display:flex;gap:12px;flex-wrap:wrap}
 .hero-img img{width:100%;max-width:440px;display:block;margin:0 auto}
@@ -32,6 +33,9 @@ h3{font-size:1.2rem}
 .trust div:first-child{border-left:0}
 .trust b{display:block;font-family:Fraunces,Georgia,serif;font-size:1.05rem;color:var(--green);word-break:break-all}
 .trust span{display:block;font-size:.8rem;color:var(--mut)}
+.feats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.feats .card{padding:16px 18px;font-weight:600;color:var(--green);border-left:4px solid var(--honey)}
+@media(max-width:640px){.feats{grid-template-columns:1fr}}
 .chips{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px}
 .chips li{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:12px 14px 12px 38px;font-weight:600;position:relative}
 .chips li::before{content:"";position:absolute;left:15px;top:50%;width:11px;height:11px;margin-top:-5.5px;border-radius:50%;background:var(--honey)}

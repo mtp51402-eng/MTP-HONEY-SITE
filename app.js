@@ -3,8 +3,8 @@
   var S = window.SITE, $ = function (id) { return document.getElementById(id); };
   var T = {
     ml: {
-      h1: "ശുദ്ധമായ തേൻ, ഒൻപത് ഔഷധക്കൂട്ടുകളോടെ", sub: "പരമ്പരാഗത ചേരുവകൾ ചേർത്ത MTP ഹെർബൽ ഹണി. WhatsApp വഴി എളുപ്പത്തിൽ ഓർഡർ ചെയ്യാം.",
-      cta: "ഓർഡർ ചെയ്യുക", ingLink: "ചേരുവകൾ കാണുക", trFssai: "FSSAI രജിസ്ട്രേഷൻ", trHerbs: "ഔഷധക്കൂട്ടുകൾ", trOrder: "എളുപ്പത്തിൽ ഓർഡർ",
+      h1: "പരമ്പരാഗത രുചിക്കൂട്ട്", tag: "Natural Sweetness with Aromatic Spices", sub: "ശുദ്ധമായ തേനിന്റെ സ്വാഭാവിക മധുരവും സുഗന്ധവ്യഞ്ജനങ്ങളുടെ തനതായ രുചിയും മണവും. WhatsApp വഴി എളുപ്പത്തിൽ ഓർഡർ ചെയ്യാം.", featTitle: "സവിശേഷതകൾ", f1: "ശുദ്ധമായ തേനിന്റെ സ്വാഭാവിക മധുരം", f2: "സുഗന്ധവ്യഞ്ജനങ്ങളുടെ തനതായ രുചിയും മണവും", f3: "പലതരം വിഭവങ്ങളിലും പാനീയങ്ങളിലും ചേർക്കാൻ അനുയോജ്യം",
+      cta: "ഓർഡർ ചെയ്യുക", ingLink: "ചേരുവകൾ കാണുക", trFssai: "FSSAI രജിസ്ട്രേഷൻ", trHerbs: "ചേരുവകൾ, തേനിനൊപ്പം", trOrder: "എളുപ്പത്തിൽ ഓർഡർ",
       ingTitle: "ചേരുവകൾ", orderTitle: "ഓർഡർ ചെയ്യാം", detailsTitle: "നിങ്ങളുടെ വിവരങ്ങൾ",
       fName: "പേര്", fPhone: "ഫോൺ നമ്പർ", fAddr: "വിലാസം (വീട്ടു പേര്, സ്ഥലം)", fPlace: "ജില്ല / സ്ഥലം", fPin: "പിൻകോഡ്", fNote: "കുറിപ്പ് (ഓപ്ഷണൽ)",
       payTitle: "GPay വഴി പേയ്മെന്റ്", payAmt: "അടയ്ക്കേണ്ട തുക", copy: "പകർത്തുക", copied: "പകർത്തി",
@@ -17,8 +17,8 @@
       mPay: "പേയ്മെന്റ്", mPayV: "GPay — സ്ക്രീൻഷോട്ട് ഈ ചാറ്റിൽ അയക്കുന്നു"
     },
     en: {
-      h1: "Pure honey with nine traditional herbs", sub: "MTP Herbal Honey, blended with classic herbs and spices. Order easily on WhatsApp.",
-      cta: "Order now", ingLink: "See ingredients", trFssai: "FSSAI registration", trHerbs: "herbs and spices", trOrder: "easy ordering",
+      h1: "A traditional taste blend", tag: "Natural Sweetness with Aromatic Spices", sub: "The natural sweetness of pure honey with the distinctive taste and aroma of spices. Order easily on WhatsApp.", featTitle: "Highlights", f1: "The natural sweetness of pure honey", f2: "The distinctive taste and aroma of spices", f3: "Suitable for adding to many dishes and drinks",
+      cta: "Order now", ingLink: "See ingredients", trFssai: "FSSAI registration", trHerbs: "ingredients with the honey", trOrder: "easy ordering",
       ingTitle: "Ingredients", orderTitle: "Place your order", detailsTitle: "Your details",
       fName: "Name", fPhone: "Phone number", fAddr: "Address (house name, area)", fPlace: "District / place", fPin: "Pincode", fNote: "Note (optional)",
       payTitle: "Pay with GPay", payAmt: "Amount to pay", copy: "Copy", copied: "Copied",
