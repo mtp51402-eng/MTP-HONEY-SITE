@@ -63,8 +63,10 @@
     document.querySelectorAll(".lang button").forEach(function (b) { b.classList.toggle("on", b.dataset.lang === lang); });
     $("send").textContent = t("send");
     $("orderNote").textContent = S.orderNote[lang];
-    var p0 = S.products[0];
-    $("ingList").innerHTML = p0.ingredients[lang].map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("");
+    $("ingList").innerHTML = S.products.map(function (p) {
+      return (S.products.length > 1 ? '<h3 class="ing-name">' + esc(p.name[lang]) + "</h3>" : "") +
+        '<ul class="chips">' + p.ingredients[lang].map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>";
+    }).join("");
     $("trFssai").textContent = S.fssai || "";
     document.querySelector(".trust div:first-child").hidden = !S.fssai;
     var f = ["<strong>" + esc(S.brand) + "</strong>"];

@@ -40,6 +40,25 @@ window.SITE = {
         { label: "500 g", price: 480 },
         { label: "1 kg",  price: 900 }
       ]
+    },
+    {
+      id: "pure-honey",
+      name: { ml: "MTP പ്യുവർ ഹണി", en: "MTP Pure Honey" },
+      image: "images/pure-honey.jpg",     // യഥാർത്ഥ ഫോട്ടോ ഈ പേരിൽ images ഫോൾഡറിൽ ഇട്ടാൽ അത് കാണിക്കും
+      fallbackImage: "images/pure-honey.svg",
+      desc: {
+        ml: "പ്രകൃതിദത്തമായ ശുദ്ധമായ തേൻ.",
+        en: "Natural pure honey."
+      },
+      ingredients: {
+        ml: ["ശുദ്ധമായ തേൻ"],
+        en: ["Pure honey"]
+      },
+      sizes: [
+        { label: "150 g", price: 80 },
+        { label: "500 g", price: 250 },
+        { label: "1 kg",  price: 500 }
+      ]
     }
   ]
 };
